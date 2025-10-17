@@ -1,0 +1,48 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*.code-workspace
+
+# Environment files
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+
+# Python backend artifacts
+backend/.venv/
+__pycache__/
+*.py[cod]
+backend/build/
+backend/dist/
+backend/wheels/
+backend/*.egg-info
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/.hypothesis/
+backend/.benchmarks/
+
+# Node/Vite frontend artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/*.local
+frontend/.eslintcache
+frontend/*.tsbuildinfo
+frontend/coverage/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Logs
+logs/
+*.log
